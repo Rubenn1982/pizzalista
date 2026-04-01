@@ -295,8 +295,9 @@ input[type=color]{cursor:pointer;}
 /* ===== MOBILE NAV ===== */
 @media(max-width:640px){
   .topnav-links{display:none!important;}
-  .mob-nav{position:fixed;bottom:0;left:0;right:0;background:var(--nav);border-top:1px solid var(--brd);display:flex;padding:6px 0 10px;z-index:70;backdrop-filter:blur(12px);}
-  .mob-nav-item{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;padding:4px 2px;color:var(--t2);font-size:.54rem;font-weight:700;letter-spacing:.3px;transition:color .2s;}
+  .mob-nav{position:fixed;bottom:0;left:0;right:0;background:var(--nav);border-top:1px solid var(--brd);display:flex;overflow-x:auto;scrollbar-width:none;padding:6px 4px 10px;z-index:70;backdrop-filter:blur(12px);}
+  .mob-nav::-webkit-scrollbar{display:none;}
+  .mob-nav-item{flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;padding:4px 10px;color:var(--t2);font-size:.54rem;font-weight:700;letter-spacing:.3px;transition:color .2s;}
   .mob-nav-item .mni{font-size:1.2rem;}
   .mob-nav-item.active{color:var(--accent);}
   .page-content{padding-bottom:90px;}
@@ -371,10 +372,13 @@ input[type=color]{cursor:pointer;}
   </nav>
   <div class="mob-nav z1">
     <div class="mob-nav-item active" data-sec="dashboard"><span class="mni">📋</span>INICIO</div>
+    <div class="mob-nav-item" data-sec="mi-negocio"><span class="mni">🏪</span>NEGOCIO</div>
     <div class="mob-nav-item" data-sec="precios"><span class="mni">🏷️</span>PRECIOS</div>
     <div class="mob-nav-item" data-sec="compras"><span class="mni">🛒</span>COMPRAS</div>
     <div class="mob-nav-item" data-sec="clientes"><span class="mni">👥</span>CLIENTES</div>
     <div class="mob-nav-item" data-sec="metricas"><span class="mni">📊</span>MÉTRICAS</div>
+    <div class="mob-nav-item" data-sec="apariencia"><span class="mni">🎨</span>LOOK</div>
+    <div class="mob-nav-item" data-sec="compartir"><span class="mni">🔗</span>COMPARTIR</div>
     <div class="mob-nav-item" data-sec="config"><span class="mni">⚙️</span>CONFIG</div>
   </div>
 
